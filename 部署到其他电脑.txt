@@ -1,0 +1,2 @@
+本兼容版部署步骤见 DEPLOY.md。
+原项目是 Jakarta EE 10 / Tomcat 10.1 版本，不在本目录中修改。
